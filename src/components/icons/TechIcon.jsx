@@ -14,6 +14,11 @@ import {
   siJavascript,
   siJoomla,
   siJquery,
+  siMongodb,
+  siMysql,
+  siNodedotjs,
+  siExpress,
+  siPhp,
   siNetlify,
   siNextdotjs,
   siNpm,
@@ -65,6 +70,11 @@ export const BRAND_ICONS = {
   github: siGithub,
   figma: siFigma,
   wordpress: siWordpress,
+  php: siPhp,
+  nodejs: siNodedotjs,
+  express: siExpress,
+  mongodb: siMongodb,
+  mysql: siMysql,
   woocommerce: siWoocommerce,
   elementor: siElementor,
   wix: siWix,
@@ -88,7 +98,7 @@ export const BRAND_ICONS = {
 };
 
 /** Brand colours that are too dark to read on the dark theme get no hover tint. */
-const DARK_BRANDS = new Set(['github', 'nextjs', 'squarespace', 'vercel', 'x']);
+const DARK_BRANDS = new Set(['github', 'nextjs', 'squarespace', 'vercel', 'x', 'express']);
 
 /** Brand colour for a tech icon (used for hover tints). */
 export const brandColor = (name) =>
