@@ -3,16 +3,16 @@
     "name": "Mehedi Hasan",
     "logo": "MEHEDI",
     "logoMark": "MD",
-    "role": "Web Developer",
-    "experience": "5–6 years",
+    "role": "WordPress Developer",
+    "experience": "7 years",
     "email": "mehedi6463@gmail.com",
-    "location": "Dhaka, Bangladesh.",
+    "location": "Dhaka, Bangladesh",
     "cvUrl": "/uploads/mehedi_hasan-cv-_2025-mwkty7vx.pdf",
-    "cvIsPlaceholder": true,
+    "cvIsPlaceholder": false,
     "cvLabel": "Download CV",
     "availability": {
       "available": true,
-      "label": "This site is under construction",
+      "label": "WordPress Developer · Building toward Full-Stack",
       "busyLabel": "right now"
     },
     "socials": [
@@ -29,29 +29,29 @@
     ]
   },
   "seo": {
-    "title": "Mehedi Hasan — Web Developer",
-    "description": "Mehedi Hasan is a Web Developer with 5–6 years of experience building modern, responsive, high-performance websites and web apps with React, JavaScript, Tailwind CSS and WordPress  etc.",
+    "title": "Mehedi Hasan — WordPress Developer",
+    "description": "Mehedi Hasan is a WordPress Developer with 7 years of professional experience building fast, responsive websites, now deepening JavaScript and building toward React, Next.js and Node.js full-stack development.",
     "siteUrl": "https://portfolio-site.mehedi6463.workers.dev/"
   },
   "theme": {
-    "defaultMode": "system",
+    "defaultMode": "dark",
     "dark": {
-      "bg": "#061a23",
-      "bg2": "#092635",
-      "surface": "#0b2a38",
-      "ink": "#eaf4f1",
-      "muted": "#93b2aa",
-      "accent": "#9ec8b9",
-      "accent2": "#5c8374"
+      "bg": "#0d0714",
+      "bg2": "#150a24",
+      "surface": "#1b0f2e",
+      "ink": "#f3efff",
+      "muted": "#b8a6d9",
+      "accent": "#c084fc",
+      "accent2": "#7e22ce"
     },
     "light": {
-      "bg": "#f3f8f6",
-      "bg2": "#e8f1ed",
+      "bg": "#faf7ff",
+      "bg2": "#f1eaff",
       "surface": "#ffffff",
-      "ink": "#092635",
-      "muted": "#476660",
-      "accent": "#1b4242",
-      "accent2": "#5c8374"
+      "ink": "#1b0f2e",
+      "muted": "#6d5a8a",
+      "accent": "#7e22ce",
+      "accent2": "#a855f7"
     }
   },
   "layout": [
@@ -95,39 +95,39 @@
   "hero": {
     "greeting": "Hi, I'm",
     "showWave": true,
-    "headline": "Web Developer Crafting",
-    "highlight": "Modern Digital Experiences.",
-    "text": "I'm a passionate Web Developer with 5–6 years of experience turning creative ideas into responsive, interactive, and high-performance web experiences.",
-    "image": "/uploads/mehedi-mwkuos4e.webp",
-    "imageAlt": "Portrait of Mehedi Hasan",
+    "headline": "WordPress Developer",
+    "highlight": "Building Toward Full-Stack.",
+    "text": "I'm a web developer with 7 years of professional experience specialising in WordPress — themes, customisation and client sites that are fast and easy to manage. Now I'm deepening my JavaScript and building toward React, Next.js and Node.js.",
+    "image": "/images/hero-laptop.webp",
+    "imageAlt": "Illustration of Mehedi Hasan working on a laptop",
     "primaryLabel": "View My Work",
     "resumeLabel": "Download Resume",
     "contactLabel": "Contact Me",
     "scrollLabel": "Scroll to explore",
     "chips": [
       {
-        "icon": "react",
-        "label": "React.js"
+        "icon": "wordpress",
+        "label": "WordPress"
       },
       {
         "icon": "javascript",
         "label": "JavaScript"
       },
       {
+        "icon": "php",
+        "label": "PHP"
+      },
+      {
+        "icon": "react",
+        "label": "React.js"
+      },
+      {
         "icon": "tailwind",
         "label": "Tailwind CSS"
       },
       {
-        "icon": "css3",
-        "label": "CSS3"
-      },
-      {
         "icon": "html5",
         "label": "HTML5"
-      },
-      {
-        "icon": "javascript",
-        "label": "PHP"
       }
     ],
     "codeCard": {
@@ -137,15 +137,19 @@
       "entries": [
         {
           "key": "role",
-          "value": "'Frontend Dev'"
+          "value": "'WordPress Developer'"
         },
         {
           "key": "stack",
-          "value": "['React', 'Tailwind']"
+          "value": "['WordPress', 'JavaScript', 'PHP']"
         },
         {
           "key": "experience",
-          "value": "'5–6 yrs'"
+          "value": "'7 yrs'"
+        },
+        {
+          "key": "learning",
+          "value": "['React', 'Next.js', 'Node.js']"
         },
         {
           "key": "coffee",
@@ -155,29 +159,30 @@
     },
     "showMarquee": true,
     "marquee": [
+      "WordPress",
+      "JavaScript (ES6+)",
+      "PHP",
       "HTML5",
       "CSS3",
-      "JavaScript (ES6+)",
-      "React.js",
       "Tailwind CSS",
       "Bootstrap",
-      "WordPress",
-      "Wix",
+      "React.js",
       "Responsive Design",
       "Git & GitHub",
-      "Performance"
+      "Performance",
+      "SEO"
     ]
   },
   "about": {
     "eyebrow": "About me",
     "title": "A Little About Me",
-    "image": "/images/about.webp",
-    "imageAlt": "Mehedi Hasan sitting on a motorcycle on a city street",
-    "caption": "Mehedi Hasan · Web Developer",
+    "image": "/images/hero.webp",
+    "imageAlt": "Mehedi Hasan in a purple shirt beside his motorcycle",
+    "caption": "Mehedi Hasan · WordPress Developer",
     "paragraphs": [
-      "This is  **Mehedi Hasan**, a web developer who enjoys the moment a design stops being a static picture and becomes something people can actually use. For the past **5–6 years**, that has been my work — building websites and web applications that are fast, responsive and easy to use.",
-      "My focus is turning UI/UX designs into clean, reusable and maintainable frontend code with HTML, CSS, JavaScript, React and Tailwind CSS — and building and customising sites on CMS platforms like WordPress and Wix. I care about the details that make an interface feel right: consistent spacing, smooth interactions, accessible markup and layouts that hold up on every screen size.",
-      "The web keeps moving, so I keep learning — exploring new tools, patterns and techniques that help me build better experiences."
+      "This is **Mehedi Hasan**, a web developer who enjoys the moment a design stops being a static picture and becomes something people can actually use. For the past **7 years**, that has been my work — building and customising WordPress websites that are fast, responsive and easy for clients to manage.",
+      "My specialisation is WordPress: themes, page builders, customisation with CSS and JavaScript, and turning UI/UX designs into clean, maintainable frontend code with HTML, CSS, JavaScript and Tailwind CSS. I care about the details that make an interface feel right: consistent spacing, smooth interactions, accessible markup and layouts that hold up on every screen size.",
+      "Now I'm expanding beyond WordPress toward full-stack development — deepening my JavaScript first, then React, Next.js and Node.js — so I can build complete web applications, frontend to backend."
     ],
     "showSignature": true,
     "signature": "/images/signature.png",
@@ -190,18 +195,18 @@
       },
       {
         "label": "Role",
-        "value": "Frontend Developer",
+        "value": "WordPress Developer",
         "placeholder": false
       },
       {
         "label": "Experience",
-        "value": "5–6 years",
+        "value": "7 years",
         "placeholder": false
       },
       {
         "label": "Location",
-        "value": "Your City, Country",
-        "placeholder": true
+        "value": "Dhaka, Bangladesh",
+        "placeholder": false
       }
     ],
     "pillars": [
@@ -228,6 +233,32 @@
     "description": "The tools, platforms and practices I rely on to ship reliable, good-looking websites — no made-up percentages, just what I use.",
     "groups": [
       {
+        "title": "WordPress Specialisation",
+        "caption": "My professional strength for 7 years.",
+        "skills": [
+          {
+            "name": "WordPress",
+            "icon": "wordpress",
+            "note": "Themes, customisation & client sites"
+          },
+          {
+            "name": "Elementor",
+            "icon": "elementor",
+            "note": "Page building & layout design"
+          },
+          {
+            "name": "WooCommerce",
+            "icon": "woocommerce",
+            "note": "Online store setup & customisation"
+          },
+          {
+            "name": "PHP",
+            "icon": "php",
+            "note": "WordPress backend & customisation"
+          }
+        ]
+      },
+      {
         "title": "Core Technologies",
         "caption": "The foundation of everything I build.",
         "skills": [
@@ -244,7 +275,7 @@
           {
             "name": "JavaScript",
             "icon": "javascript",
-            "note": "ES6+ and the DOM"
+            "note": "ES6+, DOM, Fetch API & async JavaScript"
           }
         ]
       },
@@ -265,29 +296,38 @@
         ]
       },
       {
-        "title": "Frontend Development",
-        "caption": "Component-driven interfaces.",
+        "title": "Currently Learning",
+        "caption": "My full-stack roadmap, in progress.",
         "skills": [
           {
             "name": "React.js",
             "icon": "react",
-            "note": "Hooks, state & reusable components"
-          }
-        ]
-      },
-      {
-        "title": "CMS & Website Builders",
-        "caption": "Sites clients can update themselves.",
-        "skills": [
-          {
-            "name": "WordPress",
-            "icon": "wordpress",
-            "note": "Themes, page builders & customisation"
+            "note": "Components, hooks & state"
           },
           {
-            "name": "Wix",
-            "icon": "wix",
-            "note": "Site setup, layouts & customisation"
+            "name": "Next.js",
+            "icon": "nextjs",
+            "note": "Full-stack React framework"
+          },
+          {
+            "name": "Node.js",
+            "icon": "nodejs",
+            "note": "Server-side JavaScript"
+          },
+          {
+            "name": "Express.js",
+            "icon": "express",
+            "note": "REST API development"
+          },
+          {
+            "name": "MongoDB",
+            "icon": "mongodb",
+            "note": "Document database"
+          },
+          {
+            "name": "MySQL",
+            "icon": "mysql",
+            "note": "Relational database & SQL"
           }
         ]
       },
@@ -306,9 +346,9 @@
             "note": "Pixel-accurate from Figma/XD"
           },
           {
-            "name": "Cross-browser Compatibility",
+            "name": "SEO",
             "icon": "Globe",
-            "note": "Consistent everywhere"
+            "note": "On-page SEO & site structure"
           },
           {
             "name": "Performance Optimization",
@@ -327,76 +367,116 @@
   "experience": {
     "eyebrow": "Experience",
     "title": "My Professional Journey",
-    "badgeTitle": "Frontend Developer",
-    "badgeText": "5–6 years of experience",
+    "badgeTitle": "WordPress Developer",
+    "badgeText": "7 years of experience",
     "items": [
       {
-        "role": "Frontend Developer",
-        "company": "[Company Name]",
-        "period": "[Start Month Year] — Present",
-        "location": "[City / Remote]",
-        "placeholder": true,
-        "summary": "[One or two sentences describing the company, the team you work in and the kind of products you build.]",
+        "role": "Web Developer",
+        "company": "AHZ Associates",
+        "period": "Aug 2022 — Present",
+        "location": "Dhaka, Bangladesh",
+        "placeholder": false,
+        "summary": "Building and customising WordPress websites for an international education consultancy and its related brands.",
         "responsibilities": [
-          "[Responsibility — e.g. what you build and own day to day]",
-          "[Responsibility — e.g. who you collaborate with (designers, backend, PMs)]",
-          "[Responsibility — e.g. standards you maintain (accessibility, performance, code review)]"
+          "Develop and customise WordPress websites with Elementor and custom CSS",
+          "Build responsive landing pages and campaign pages from design",
+          "Maintain site performance, SEO basics and content updates"
         ],
         "projects": [
-          "[Key project]",
-          "[Key project]"
+          "AHZ Associates website",
+          "MIE English Academy"
         ],
-        "achievements": [
-          "[Achievement — only add real, verifiable results]"
-        ],
-        "stack": [
-          "React.js",
+        "achievements": [],
+        "tech": [
+          "WordPress",
+          "Elementor",
           "JavaScript",
           "Tailwind CSS"
         ]
       },
       {
-        "role": "Frontend Developer",
-        "company": "[Previous Company Name]",
-        "period": "[Start Month Year] — [End Month Year]",
-        "location": "[City / Remote]",
-        "placeholder": true,
-        "summary": "[Short description of this role.]",
+        "role": "Web Developer",
+        "company": "BFEW Ltd",
+        "period": "Feb 2021 — May 2022",
+        "location": "Dhaka, Bangladesh",
+        "placeholder": false,
+        "summary": "Developed and maintained business websites on WordPress and modern frontend stacks.",
         "responsibilities": [
-          "[Responsibility]",
-          "[Responsibility]",
-          "[Responsibility]"
+          "Built responsive WordPress websites for business clients",
+          "Customised themes and layouts to match client branding",
+          "Handled site updates, fixes and optimisation"
         ],
-        "projects": [
-          "[Key project]"
-        ],
-        "achievements": [
-          "[Achievement]"
-        ],
-        "stack": [
+        "projects": [],
+        "achievements": [],
+        "tech": [
+          "WordPress",
           "HTML5",
           "CSS3",
-          "Bootstrap",
           "JavaScript"
         ]
       },
       {
-        "role": "[Earlier Role, e.g. Junior Frontend Developer]",
-        "company": "[Company Name]",
-        "period": "[Start Month Year] — [End Month Year]",
-        "location": "[City / Remote]",
-        "placeholder": true,
-        "summary": "[Where your frontend journey started.]",
+        "role": "Web Developer",
+        "company": "Z Solution",
+        "period": "Dec 2019 — Jan 2021",
+        "location": "Dhaka, Bangladesh",
+        "placeholder": false,
+        "summary": "Built client websites with WordPress, HTML, CSS, Bootstrap and JavaScript.",
         "responsibilities": [
-          "[Responsibility]",
-          "[Responsibility]"
+          "Developed responsive websites from design files",
+          "Customised WordPress themes and page-builder layouts",
+          "Worked with PHP and MySQL on dynamic site features"
         ],
         "projects": [],
         "achievements": [],
-        "stack": [
+        "tech": [
+          "WordPress",
+          "Bootstrap",
+          "JavaScript",
+          "PHP"
+        ]
+      },
+      {
+        "role": "Web Developer",
+        "company": "Next Tech Limited",
+        "period": "Mar 2019 — Oct 2019",
+        "location": "Dhaka, Bangladesh",
+        "placeholder": false,
+        "summary": "Developed and maintained company and client websites.",
+        "responsibilities": [
+          "Built and updated WordPress websites",
+          "Implemented responsive layouts with HTML, CSS and Bootstrap"
+        ],
+        "projects": [
+          "Nexttech Ltd. website"
+        ],
+        "achievements": [],
+        "tech": [
+          "WordPress",
           "HTML5",
           "CSS3",
-          "JavaScript"
+          "Bootstrap"
+        ]
+      },
+      {
+        "role": "Web Developer",
+        "company": "Sustainable Business Group",
+        "period": "Mar 2017 — Feb 2018",
+        "location": "Dhaka, Bangladesh",
+        "placeholder": false,
+        "summary": "Started my professional web development career building business websites.",
+        "responsibilities": [
+          "Built websites with HTML, CSS, Bootstrap and JavaScript",
+          "Worked with PHP and MySQL on dynamic pages"
+        ],
+        "projects": [],
+        "achievements": [],
+        "tech": [
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "PHP",
+          "MySQL"
         ]
       }
     ]
@@ -404,7 +484,7 @@
   "projects": {
     "eyebrow": "Projects",
     "title": "Some Things I've Built",
-    "description": "A selection of work across different kinds of websites. The entries below are samples. My real projects will replace them soon.",
+    "description": "A selection of real work — WordPress client sites, modern frontend builds, and my own projects.",
     "categories": [
       "Business Website",
       "Corporate Website",
@@ -415,117 +495,117 @@
     ],
     "items": [
       {
-        "id": "business",
-        "title": "[Business Website Project]",
-        "category": "Business Website",
-        "layout": "business",
-        "description": "Sample entry — a responsive multi-page website for a local business with service pages, enquiry form and SEO-friendly structure.",
+        "id": "ahz-associates",
+        "title": "AHZ Associates",
+        "category": "WordPress Website",
+        "layout": "wide",
+        "description": "Study-abroad consultancy website built and customised on WordPress, with landing pages for student recruitment campaigns.",
         "tech": [
-          "React.js",
-          "Tailwind CSS",
-          "Vite"
-        ],
-        "image": "",
-        "liveUrl": "",
-        "githubUrl": "",
-        "placeholder": true
-      },
-      {
-        "id": "corporate",
-        "title": "[Corporate Website Project]",
-        "category": "Corporate Website",
-        "layout": "corporate",
-        "description": "Sample entry — a corporate site with a reusable section system, team and careers pages, and accessible navigation.",
-        "tech": [
-          "HTML5",
-          "CSS3",
-          "Bootstrap",
+          "WordPress",
+          "Elementor",
           "JavaScript"
         ],
         "image": "",
-        "liveUrl": "",
+        "liveUrl": "https://ahzassociates.co.uk/",
         "githubUrl": "",
-        "placeholder": true
+        "placeholder": false
+      },
+      {
+        "id": "star-global-shipping",
+        "title": "Star Global Shipping",
+        "category": "WordPress Website",
+        "layout": "wide",
+        "description": "Corporate website for a UK maritime services company, presenting ship brokering, commodity trading and commercial ship management.",
+        "tech": [
+          "WordPress",
+          "Elementor"
+        ],
+        "image": "",
+        "liveUrl": "https://starglobalshipping.co.uk/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "brightmindpro",
+        "title": "Brightmindpro",
+        "category": "WordPress Website",
+        "layout": "wide",
+        "description": "Website for a Dhaka IT training and consulting company serving government agencies and banks.",
+        "tech": [
+          "WordPress",
+          "Elementor"
+        ],
+        "image": "",
+        "liveUrl": "https://brightmindpro.com/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "mie-english-academy",
+        "title": "MIE English Academy",
+        "category": "Frontend Website",
+        "layout": "wide",
+        "description": "English academy website with course listings for General English, IELTS preparation and pre-sessional programmes.",
+        "tech": [
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "JavaScript"
+        ],
+        "image": "",
+        "liveUrl": "https://mieenglishacademy.com/",
+        "githubUrl": "",
+        "placeholder": false
       },
       {
         "id": "portfolio",
-        "title": "[Portfolio Website Project]",
-        "category": "Portfolio Website",
-        "layout": "portfolio",
-        "description": "Sample entry — a personal portfolio for a creative professional with a filterable gallery and smooth scroll animations.",
+        "title": "Portfolio Website",
+        "category": "React Application",
+        "layout": "wide",
+        "description": "This portfolio — React and Vite frontend with a built-in admin panel, content managed as structured data, deployed on Cloudflare Workers.",
         "tech": [
           "React.js",
+          "Vite",
           "Tailwind CSS",
           "Motion"
         ],
         "image": "",
-        "liveUrl": "",
-        "githubUrl": "",
-        "placeholder": true
+        "liveUrl": "https://portfolio-site.mehedi6463.workers.dev/",
+        "githubUrl": "https://github.com/mehedi6463/portfolio-site",
+        "placeholder": false
       },
       {
-        "id": "ecommerce",
-        "title": "[E-commerce Frontend Project]",
-        "category": "E-commerce Frontend",
-        "layout": "ecommerce",
-        "description": "Sample entry — a storefront UI with product listing, filters, product detail and a cart flow built from reusable components.",
+        "id": "my-book-list",
+        "title": "My Book List",
+        "category": "JavaScript Project",
+        "layout": "wide",
+        "description": "A vanilla JavaScript book-list app with add, search and delete — part of my journey from WordPress to modern JavaScript development.",
         "tech": [
-          "React.js",
           "JavaScript",
-          "Tailwind CSS"
-        ],
-        "image": "",
-        "liveUrl": "",
-        "githubUrl": "",
-        "placeholder": true
-      },
-      {
-        "id": "dashboard",
-        "title": "[Dashboard UI Project]",
-        "category": "Dashboard UI",
-        "layout": "dashboard",
-        "description": "Sample entry — an admin dashboard interface with sidebar navigation, data cards, tables and a responsive layout.",
-        "tech": [
-          "React.js",
-          "Tailwind CSS"
-        ],
-        "image": "",
-        "liveUrl": "",
-        "githubUrl": "",
-        "placeholder": true
-      },
-      {
-        "id": "landing",
-        "title": "[Landing Page Project]",
-        "category": "Landing Page",
-        "layout": "landing",
-        "description": "Sample entry — a conversion-focused product landing page with a clear hero, feature sections, pricing and FAQ.",
-        "tech": [
           "HTML5",
-          "Tailwind CSS",
-          "JavaScript"
+          "CSS3"
         ],
         "image": "",
         "liveUrl": "",
-        "githubUrl": "",
-        "placeholder": true
+        "githubUrl": "https://github.com/mehedi6463/mybooklist",
+        "placeholder": false
       }
     ]
   },
   "services": {
     "eyebrow": "Services",
     "title": "What I Can Do For You",
-    "description": "From a single landing page to a full React frontend or a WordPress site — focused services built on solid, maintainable code.",
+    "description": "From a WordPress business site to a modern React frontend — focused services built on 7 years of professional experience.",
     "items": [
+      {
+        "title": "WordPress Website Development",
+        "icon": "Globe",
+        "description": "Custom WordPress sites with themes, Elementor and custom CSS — fast, responsive and easy for you to manage."
+      },
       {
         "title": "Responsive Website Development",
         "icon": "MonitorSmartphone",
         "description": "Websites that look and work right on every screen — from large desktops to small phones — built mobile-first with fluid layouts."
-      },
-      {
-        "title": "React Frontend Development",
-        "icon": "Atom",
-        "description": "Component-based React applications with clean state management, reusable UI and a structure that stays easy to maintain."
       },
       {
         "title": "Landing Page Development",
@@ -597,7 +677,7 @@
   },
   "footer": {
     "brand": "MEHEDI HASAN",
-    "description": "Frontend Developer with 5–6 years of experience building responsive, accessible and high-performance websites and web applications.",
+    "description": "WordPress Developer with 7 years of experience building responsive, accessible and high-performance websites — now building toward full-stack development.",
     "copyright": "All rights reserved."
   }
 }
