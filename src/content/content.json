@@ -176,8 +176,8 @@
   "about": {
     "eyebrow": "About me",
     "title": "A Little About Me",
-    "image": "/images/hero.webp",
-    "imageAlt": "Mehedi Hasan in a purple shirt beside his motorcycle",
+    "image": "/images/about-bike.webp",
+    "imageAlt": "Illustration of Mehedi Hasan riding his motorcycle",
     "caption": "Mehedi Hasan · WordPress Developer",
     "paragraphs": [
       "This is **Mehedi Hasan**, a web developer who enjoys the moment a design stops being a static picture and becomes something people can actually use. For the past **7 years**, that has been my work — building and customising WordPress websites that are fast, responsive and easy for clients to manage.",
