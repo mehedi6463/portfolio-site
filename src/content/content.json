@@ -7,7 +7,7 @@
     "experience": "7 years",
     "email": "mehedi6463@gmail.com",
     "location": "Dhaka, Bangladesh",
-    "cvUrl": "/uploads/mehedi_hasan-cv-_2025-mwkty7vx.pdf",
+    "cvUrl": "/uploads/mehedi-hasan-cv.pdf",
     "cvIsPlaceholder": false,
     "cvLabel": "Download CV",
     "availability": {
@@ -513,15 +513,80 @@
       {
         "id": "star-global-shipping",
         "title": "Star Global Shipping",
-        "category": "WordPress Website",
+        "category": "React Website",
         "layout": "wide",
-        "description": "Corporate website for a UK maritime services company, presenting ship brokering, commodity trading and commercial ship management.",
+        "description": "Corporate website for a UK maritime services company, presenting ship brokering, commodity trading and commercial ship management. I designed and built the frontend.",
         "tech": [
-          "WordPress",
-          "Elementor"
+          "React.js",
+          "JavaScript",
+          "Tailwind CSS"
         ],
         "image": "",
         "liveUrl": "https://starglobalshipping.co.uk/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "zahirul-islam",
+        "title": "Zahirul Islam (CIP)",
+        "category": "Next.js Website",
+        "layout": "wide",
+        "description": "Personal website for a British-Bangladeshi education entrepreneur and philanthropist, presenting his work, ventures and charitable initiatives. I designed and built the frontend.",
+        "tech": [
+          "Next.js",
+          "React.js",
+          "JavaScript"
+        ],
+        "image": "",
+        "liveUrl": "https://zahirul-islam.com/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "captain-kibria",
+        "title": "Captain AKM Golam Kibria",
+        "category": "Next.js Website",
+        "layout": "wide",
+        "description": "Personal website for a master mariner and maritime trade leader, sharing his career, vision and humanitarian work. I designed and built the frontend.",
+        "tech": [
+          "Next.js",
+          "React.js",
+          "JavaScript"
+        ],
+        "image": "",
+        "liveUrl": "https://captainkibria.com/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "expohe",
+        "title": "ExpoHE",
+        "category": "Next.js Website",
+        "layout": "wide",
+        "description": "Event website for Bangladesh's abroad higher education expo, where students meet global universities face to face, with event details and registration. I designed and built the frontend.",
+        "tech": [
+          "Next.js",
+          "React.js",
+          "JavaScript"
+        ],
+        "image": "",
+        "liveUrl": "https://expohe.com/",
+        "githubUrl": "",
+        "placeholder": false
+      },
+      {
+        "id": "mostafa-hazera-foundation",
+        "title": "Dr. Mostafa-Hazera Foundation",
+        "category": "React Website",
+        "layout": "wide",
+        "description": "Website for a humanitarian foundation working through education, healthcare and sustainable development. I designed and built the frontend.",
+        "tech": [
+          "React.js",
+          "JavaScript",
+          "Tailwind CSS"
+        ],
+        "image": "",
+        "liveUrl": "https://mostafahazera.org/",
         "githubUrl": "",
         "placeholder": false
       },
