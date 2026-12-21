@@ -3,8 +3,8 @@
     "name": "Mehedi Hasan",
     "logo": "MEHEDI",
     "logoMark": "MD",
-    "role": "WordPress Developer",
-    "experience": "7 years",
+    "role": "Web Developer",
+    "experience": "6+ years",
     "email": "mehedi6463@gmail.com",
     "location": "Dhaka, Bangladesh",
     "cvUrl": "/uploads/mehedi-hasan-cv.pdf",
@@ -98,38 +98,13 @@
     "headline": "WordPress Developer",
     "highlight": "Building Toward Full-Stack.",
     "text": "I'm a web developer with 7 years of professional experience specialising in WordPress — themes, customisation and client sites that are fast and easy to manage. Now I'm deepening my JavaScript and building toward React, Next.js and Node.js.",
-    "image": "/images/hero-laptop.webp",
+    "image": "/images/hero-laptop-transparent.webp",
     "imageAlt": "Illustration of Mehedi Hasan working on a laptop",
     "primaryLabel": "View My Work",
     "resumeLabel": "Download Resume",
     "contactLabel": "Contact Me",
     "scrollLabel": "Scroll to explore",
-    "chips": [
-      {
-        "icon": "wordpress",
-        "label": "WordPress"
-      },
-      {
-        "icon": "javascript",
-        "label": "JavaScript"
-      },
-      {
-        "icon": "php",
-        "label": "PHP"
-      },
-      {
-        "icon": "react",
-        "label": "React.js"
-      },
-      {
-        "icon": "tailwind",
-        "label": "Tailwind CSS"
-      },
-      {
-        "icon": "html5",
-        "label": "HTML5"
-      }
-    ],
+    "chips": [],
     "codeCard": {
       "show": true,
       "filename": "mehedi.js",
@@ -483,7 +458,7 @@
   },
   "projects": {
     "eyebrow": "Projects",
-    "title": "Some Things I've Built",
+    "title": "Some of live site  that I've Built",
     "description": "A selection of real work — WordPress client sites, modern frontend builds, and my own projects.",
     "categories": [
       "Business Website",
@@ -494,22 +469,6 @@
       "Landing Page"
     ],
     "items": [
-      {
-        "id": "ahz-associates",
-        "title": "AHZ Associates",
-        "category": "WordPress Website",
-        "layout": "wide",
-        "description": "Study-abroad consultancy website built and customised on WordPress, with landing pages for student recruitment campaigns.",
-        "tech": [
-          "WordPress",
-          "Elementor",
-          "JavaScript"
-        ],
-        "image": "",
-        "liveUrl": "https://ahzassociates.co.uk/",
-        "githubUrl": "",
-        "placeholder": false
-      },
       {
         "id": "star-global-shipping",
         "title": "Star Global Shipping",
@@ -606,23 +565,6 @@
         "placeholder": false
       },
       {
-        "id": "mie-english-academy",
-        "title": "MIE English Academy",
-        "category": "Frontend Website",
-        "layout": "wide",
-        "description": "English academy website with course listings for General English, IELTS preparation and pre-sessional programmes.",
-        "tech": [
-          "HTML",
-          "CSS",
-          "Tailwind CSS",
-          "JavaScript"
-        ],
-        "image": "",
-        "liveUrl": "https://mieenglishacademy.com/",
-        "githubUrl": "",
-        "placeholder": false
-      },
-      {
         "id": "portfolio",
         "title": "Portfolio Website",
         "category": "React Application",
@@ -637,22 +579,6 @@
         "image": "",
         "liveUrl": "https://portfolio-site.mehedi6463.workers.dev/",
         "githubUrl": "https://github.com/mehedi6463/portfolio-site",
-        "placeholder": false
-      },
-      {
-        "id": "my-book-list",
-        "title": "My Book List",
-        "category": "JavaScript Project",
-        "layout": "wide",
-        "description": "A vanilla JavaScript book-list app with add, search and delete — part of my journey from WordPress to modern JavaScript development.",
-        "tech": [
-          "JavaScript",
-          "HTML5",
-          "CSS3"
-        ],
-        "image": "",
-        "liveUrl": "",
-        "githubUrl": "https://github.com/mehedi6463/mybooklist",
         "placeholder": false
       }
     ]
