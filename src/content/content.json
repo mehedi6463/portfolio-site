@@ -11,9 +11,9 @@
     "cvIsPlaceholder": false,
     "cvLabel": "Download CV",
     "availability": {
-      "available": true,
-      "label": "WordPress Developer · Building toward Full-Stack",
-      "busyLabel": "right now"
+      "available": false,
+      "label": "",
+      "busyLabel": ""
     },
     "socials": [
       {
@@ -29,12 +29,12 @@
     ]
   },
   "seo": {
-    "title": "Mehedi Hasan — WordPress Developer",
-    "description": "Mehedi Hasan is a WordPress Developer with 7 years of professional experience building fast, responsive websites, now deepening JavaScript and building toward React, Next.js and Node.js full-stack development.",
+    "title": "Mehedi Hasan — Web Developer",
+    "description": "Mehedi Hasan is a Web Developer with 6+ years of professional experience building fast, responsive websites, now deepening JavaScript and building toward React, Next.js and Node.js full-stack development.",
     "siteUrl": "https://portfolio-site.mehedi6463.workers.dev/"
   },
   "theme": {
-    "defaultMode": "dark",
+    "defaultMode": "system",
     "dark": {
       "bg": "#0d0714",
       "bg2": "#150a24",
@@ -78,7 +78,7 @@
     {
       "id": "services",
       "label": "Services",
-      "visible": true
+      "visible": false
     },
     {
       "id": "process",
@@ -95,7 +95,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "showWave": true,
-    "headline": "WordPress Developer",
+    "headline": "Web Developer",
     "highlight": "Building Toward Full-Stack.",
     "text": "I'm a web developer with 7 years of professional experience specialising in WordPress — themes, customisation and client sites that are fast and easy to manage. Now I'm deepening my JavaScript and building toward React, Next.js and Node.js.",
     "image": "/images/hero-laptop-transparent.webp",

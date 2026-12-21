@@ -3,6 +3,7 @@ import { LoaderCircle } from 'lucide-react';
 import { getSession, logout, SESSION_EXPIRED } from './api';
 import LoginPage from './LoginPage';
 import AdminApp from './AdminApp';
+import ThemeStyle from '../components/ThemeStyle';
 
 /**
  * Shows the login page until the server confirms a signed-in session.
@@ -53,14 +54,18 @@ export default function AdminGate() {
 
   if (loading) {
     return (
-      <div className="grid min-h-screen place-items-center text-muted">
-        <LoaderCircle className="size-6 animate-spin" aria-label="Loading" />
-      </div>
+      <>
+        <ThemeStyle />
+        <div className="grid min-h-screen place-items-center text-muted">
+          <LoaderCircle className="size-6 animate-spin" aria-label="Loading" />
+        </div>
+      </>
     );
   }
 
   return (
     <>
+      <ThemeStyle />
       {editorMounted && (
         <div inert={user ? undefined : ''} aria-hidden={user ? undefined : true}>
           <AdminApp user={user} onSignOut={signOut} />
