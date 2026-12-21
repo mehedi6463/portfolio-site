@@ -104,6 +104,7 @@
     text-wrap: balance;
   }
   p { text-wrap: pretty; }
+  button:not(:disabled):hover { cursor: pointer; }
   ::selection {
     background: var(--accent);
     color: var(--on-accent);
