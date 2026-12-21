@@ -30,7 +30,7 @@
   },
   "seo": {
     "title": "Mehedi Hasan — Web Developer",
-    "description": "Mehedi Hasan is a Web Developer with 6+ years of professional experience building fast, responsive websites, now deepening JavaScript and building toward React, Next.js and Node.js full-stack development.",
+    "description": "Mehedi Hasan is a Web Developer with 7 years of professional experience specialising in WordPress and building modern React / Next.js frontends, now expanding toward Node.js full-stack development.",
     "siteUrl": "https://portfolio-site.mehedi6463.workers.dev/"
   },
   "theme": {
@@ -97,7 +97,7 @@
     "showWave": true,
     "headline": "Web Developer",
     "highlight": "Building Toward Full-Stack.",
-    "text": "I'm a web developer with 7 years of professional experience specialising in WordPress — themes, customisation and client sites that are fast and easy to manage. Now I'm deepening my JavaScript and building toward React, Next.js and Node.js.",
+    "text": "I'm a web developer with 7 years of professional experience specialising in WordPress, and building modern React / Next.js frontends for live client sites. Now I'm expanding toward Node.js full-stack development.",
     "image": "/images/hero-laptop-transparent.webp",
     "imageAlt": "Illustration of Mehedi Hasan working on a laptop",
     "primaryLabel": "View My Work",
@@ -116,7 +116,7 @@
         },
         {
           "key": "stack",
-          "value": "['WordPress', 'JavaScript', 'PHP']"
+          "value": "['WordPress', 'JavaScript', 'React', 'Next.js']"
         },
         {
           "key": "experience",
@@ -124,7 +124,7 @@
         },
         {
           "key": "learning",
-          "value": "['React', 'Next.js', 'Node.js']"
+          "value": "['Node.js', 'Express', 'MongoDB']"
         },
         {
           "key": "coffee",
@@ -157,7 +157,7 @@
     "paragraphs": [
       "This is **Mehedi Hasan**, a web developer who enjoys the moment a design stops being a static picture and becomes something people can actually use. For the past **7 years**, that has been my work — building and customising WordPress websites that are fast, responsive and easy for clients to manage.",
       "My specialisation is WordPress: themes, page builders, customisation with CSS and JavaScript, and turning UI/UX designs into clean, maintainable frontend code with HTML, CSS, JavaScript and Tailwind CSS. I care about the details that make an interface feel right: consistent spacing, smooth interactions, accessible markup and layouts that hold up on every screen size.",
-      "Now I'm expanding beyond WordPress toward full-stack development — deepening my JavaScript first, then React, Next.js and Node.js — so I can build complete web applications, frontend to backend."
+      "Alongside WordPress, I now design and build React and Next.js frontends for live client sites. Next, I'm expanding toward Node.js backend and full-stack development so I can build complete web applications, frontend to backend."
     ],
     "showSignature": true,
     "signature": "/images/signature.png",
@@ -271,19 +271,25 @@
         ]
       },
       {
-        "title": "Currently Learning",
-        "caption": "My full-stack roadmap, in progress.",
+        "title": "Frontend Development",
+        "caption": "Live client sites built with React and Next.js.",
         "skills": [
           {
             "name": "React.js",
             "icon": "react",
-            "note": "Components, hooks & state"
+            "note": "Live client frontends"
           },
           {
             "name": "Next.js",
             "icon": "nextjs",
-            "note": "Full-stack React framework"
-          },
+            "note": "Zahirul Islam, Captain Kibria, ExpoHE"
+          }
+        ]
+      },
+      {
+        "title": "Currently Learning",
+        "caption": "My full-stack roadmap, in progress.",
+        "skills": [
           {
             "name": "Node.js",
             "icon": "nodejs",
