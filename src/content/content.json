@@ -569,23 +569,6 @@
         "liveUrl": "https://brightmindpro.com/",
         "githubUrl": "",
         "placeholder": false
-      },
-      {
-        "id": "portfolio",
-        "title": "Portfolio Website",
-        "category": "React Application",
-        "layout": "wide",
-        "description": "This portfolio — React and Vite frontend with a built-in admin panel, content managed as structured data, deployed on Cloudflare Workers.",
-        "tech": [
-          "React.js",
-          "Vite",
-          "Tailwind CSS",
-          "Motion"
-        ],
-        "image": "",
-        "liveUrl": "https://portfolio-site.mehedi6463.workers.dev/",
-        "githubUrl": "https://github.com/mehedi6463/portfolio-site",
-        "placeholder": false
       }
     ]
   },
